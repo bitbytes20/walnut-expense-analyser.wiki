@@ -12,8 +12,9 @@ Phase epics are tracked in GitHub Issues, with wave stories created after each p
 
 - Phase 1 is complete and merged into `release/1.0.0`
 - Phase 1 tracking: Epic `#1`, Stories `#14`, `#15`, `#16`
-- Phase 2 is planned and ready for execution on `phase/2-statement-import-pipeline`
+- Phase 2 is complete and in review on PR `#21`
 - Phase 2 tracking: Epic `#2`, Stories `#18`, `#19`, `#20`
+- Next up: Phase 3 discussion and planning
 
 ## Foundation Focus
 

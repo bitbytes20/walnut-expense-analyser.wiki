@@ -4,9 +4,9 @@ Phase 2 covers the statement import pipeline: ICICI CSV/XLS/XLSX staging, parser
 
 ## Status
 
-Planned and ready for execution on `phase/2-statement-import-pipeline`.
+Completed on `phase/2-statement-import-pipeline` and currently in PR review against `release/1.0.0`.
 
-## Planned Waves
+## Completed Waves
 
 - Wave 1: import fixtures, parser contracts, and preload import foundation
 - Wave 2: main-process parsing, record-only persistence, and duplicate blocking
@@ -16,7 +16,15 @@ Planned and ready for execution on `phase/2-statement-import-pipeline`.
 
 - Epic: [#2](https://github.com/bitbytes20/walnut-expense-analyser/issues/2)
 - Stories: [#18](https://github.com/bitbytes20/walnut-expense-analyser/issues/18), [#19](https://github.com/bitbytes20/walnut-expense-analyser/issues/19), [#20](https://github.com/bitbytes20/walnut-expense-analyser/issues/20)
+- PR: [#21](https://github.com/bitbytes20/walnut-expense-analyser/pull/21)
 - Branch: `phase/2-statement-import-pipeline`
+
+## Verification Artifacts
+
+- [Wave 1 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/.planning/phases/02-statement-import-pipeline/02-01-SUMMARY.md)
+- [Wave 2 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/.planning/phases/02-statement-import-pipeline/02-02-SUMMARY.md)
+- [Wave 3 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/.planning/phases/02-statement-import-pipeline/02-03-SUMMARY.md)
+- [Verification](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/.planning/phases/02-statement-import-pipeline/02-VERIFICATION.md)
 
 ## Canonical Docs
 
