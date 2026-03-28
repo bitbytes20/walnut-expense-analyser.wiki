@@ -16,8 +16,10 @@ Phase epics are tracked in GitHub Issues, with wave stories created after each p
 - Phase 2 tracking: Epic `#2`, Stories `#18`, `#19`, `#20`
 - Phase 3 is complete and in review on PR `#26`
 - Phase 3 tracking: Epic `#3`, Stories `#22`, `#23`, `#24`, `#25`
-- An enhancement branch, `enhancement/ui-polish`, is carrying shell, dashboard, and lock-screen polish ahead of Phase 4
-- Next up: Phase 4 discussion and planning
+- Phase 4 is complete and in review on PR `#33`
+- Phase 4 tracking: Epic `#4`, Stories `#29`, `#30`, `#31`, `#32`
+- The current Phase 4 branch also carries responsive shell, lock-screen, import-workspace, and ledger polish follow-through
+- Next up: Phase 5 discussion and planning
 
 ## Foundation Focus
 
@@ -25,6 +27,7 @@ Phase epics are tracked in GitHub Issues, with wave stories created after each p
 - Phase 2: Statement Import Pipeline
 - Phase 3: Review Queue and Import History
 - Phase 4: Transaction Ledger and Search
+- Phase 5: Categories and Rules
 
 ## Canonical Docs
 

@@ -11,9 +11,12 @@ This enhancement track improves the shared shell and lock-screen experience betw
 - add PIN reveal and hide behavior on the lock screen
 - refresh unit and browser coverage so the updated shell flows stay protected
 
-## Current Branch
+## Current Delivery Branch
 
-- Branch: `enhancement/ui-polish`
+- Branch: `phase/4-transaction-ledger-and-search`
+- PR: [#33](https://github.com/bitbytes20/walnut-expense-analyser/pull/33)
+
+This enhancement work is now folded into the active Phase 4 delivery branch instead of living on a separate polish branch.
 
 ## Canonical Docs
 
