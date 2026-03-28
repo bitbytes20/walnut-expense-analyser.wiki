@@ -14,13 +14,16 @@ Phase epics are tracked in GitHub Issues, with wave stories created after each p
 - Phase 1 tracking: Epic `#1`, Stories `#14`, `#15`, `#16`
 - Phase 2 is complete and in review on PR `#21`
 - Phase 2 tracking: Epic `#2`, Stories `#18`, `#19`, `#20`
-- Next up: Phase 3 discussion and planning
+- Phase 3 is complete and in review on PR `#26`
+- Phase 3 tracking: Epic `#3`, Stories `#22`, `#23`, `#24`, `#25`
+- Next up: Phase 4 discussion and planning
 
 ## Foundation Focus
 
 - Phase 1: Product Shell and Security
 - Phase 2: Statement Import Pipeline
 - Phase 3: Review Queue and Import History
+- Phase 4: Transaction Ledger and Search
 
 ## Canonical Docs
 

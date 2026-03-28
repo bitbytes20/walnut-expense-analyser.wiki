@@ -10,12 +10,14 @@ Walnut Expense Analyser is a Windows-first, local-first desktop personal finance
 - [Roadmap and Phases](Roadmap-and-Phases)
 - [Phase 1 Execution](Phase-1-Execution)
 - [Phase 2 Execution](Phase-2-Execution)
+- [Phase 3 Execution](Phase-3-Execution)
 
 ## Current Status
 
 - Phase 1 is complete and merged into `release/1.0.0`
 - Phase 2 is complete and in PR review from `phase/2-statement-import-pipeline`
-- Phase 3 is the next discussion track
+- Phase 3 is complete and in PR review from `phase/3-review-queue-and-import-history`
+- Phase 4 is the next discussion track
 
 ## Canonical Docs in Repo
 
