@@ -1,4 +1,4 @@
-﻿# Walnut Expense Analyser Wiki
+# Walnut Expense Analyser Wiki
 
 Walnut Expense Analyser is a Windows-first, local-first desktop personal finance app for importing bank statements and understanding spend with strong privacy and traceability.
 
@@ -12,16 +12,18 @@ Walnut Expense Analyser is a Windows-first, local-first desktop personal finance
 - [Phase 2 Execution](Phase-2-Execution)
 - [Phase 3 Execution](Phase-3-Execution)
 - [Phase 4 Execution](Phase-4-Execution)
+- [Phase 5 Execution](Phase-5-Execution)
 - [UI Polish Enhancements](UI-Polish-Enhancements)
 
 ## Current Status
 
 - Phase 1 is complete and merged into `release/1.0.0`
-- Phase 2 is complete and in PR review from `phase/2-statement-import-pipeline`
-- Phase 3 is complete and in PR review from `phase/3-review-queue-and-import-history`
+- Phase 2 is complete and in PR review on [#21](https://github.com/bitbytes20/walnut-expense-analyser/pull/21)
+- Phase 3 is complete and in PR review on [#26](https://github.com/bitbytes20/walnut-expense-analyser/pull/26)
 - Phase 4 is complete and in PR review on [#33](https://github.com/bitbytes20/walnut-expense-analyser/pull/33)
-- The Phase 4 branch also carries the current shell, lock-screen, import-workspace, and ledger polish refinements
-- Phase 5 is the next discussion track
+- Phase 5 is complete and in PR review on [#40](https://github.com/bitbytes20/walnut-expense-analyser/pull/40)
+- The product now includes the dedicated Categories & Rules workspace with protected starter taxonomy and reusable rule previews
+- Phase 6 is the next discussion track
 
 ## Canonical Docs in Repo
 

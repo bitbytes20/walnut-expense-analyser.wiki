@@ -1,4 +1,4 @@
-﻿# Roadmap and Phases
+# Roadmap and Phases
 
 The roadmap is organized into three releases:
 
@@ -18,8 +18,9 @@ Phase epics are tracked in GitHub Issues, with wave stories created after each p
 - Phase 3 tracking: Epic `#3`, Stories `#22`, `#23`, `#24`, `#25`
 - Phase 4 is complete and in review on PR `#33`
 - Phase 4 tracking: Epic `#4`, Stories `#29`, `#30`, `#31`, `#32`
-- The current Phase 4 branch also carries responsive shell, lock-screen, import-workspace, and ledger polish follow-through
-- Next up: Phase 5 discussion and planning
+- Phase 5 is complete and in review on PR `#40`
+- Phase 5 tracking: Epic `#5`, Stories `#35`, `#36`, `#37`, `#39`
+- Next up: Phase 6 discussion and planning
 
 ## Foundation Focus
 
@@ -28,6 +29,7 @@ Phase epics are tracked in GitHub Issues, with wave stories created after each p
 - Phase 3: Review Queue and Import History
 - Phase 4: Transaction Ledger and Search
 - Phase 5: Categories and Rules
+- Phase 6: Dashboard Analytics
 
 ## Canonical Docs
 
