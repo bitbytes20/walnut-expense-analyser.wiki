@@ -21,10 +21,22 @@ Walnut Expense Analyser is a Windows-first, local-first desktop personal finance
 
 **v1.0 (Release 1: Foundation) is complete.** All 8 phases merged into `release/1.0.0` on 2026-03-29.
 
-- 30 execution waves shipped across 8 phases
+**v2.0 (Release 2: Core) is planned.** 49 requirements across 6 phases (9–14), tracked on [milestone v2.0 Release 2: Core](https://github.com/bitbytes20/walnut-expense-analyser/milestone/2) due 2026-04-05.
+
+- 30 execution waves shipped across 8 phases in v1.0
 - Full import-to-insight loop working end-to-end
-- Audit ledger, diagnostics export, settings, backup/restore, and keyboard accessibility all included
-- Next: v2.0 Release 2: Core (Phases 9–11)
+- Next: Phase 9 — Workflow Polish
+
+## v2.0 Scope (Phases 9–14)
+
+| Phase | Name | Key Capabilities | Requirements |
+|-------|------|-----------------|--------------|
+| 9 | Workflow Polish | Batch categorize, bulk review queue, import retry, filter presets | WORKFLOW-01–09 |
+| 10 | Rule System Expansion | AND conditions, regex, category rename/merge/archive, rule export/import | RULES-01–11 |
+| 11 | Budgeting Foundations | Monthly targets, budget vs actual, over-budget alerts, rollover | BUDGET-01–05 |
+| 12 | AI Insights | Claude API or Ollama, owner-triggered insights card | AI-01–04 |
+| 13 | Family Members | Multi-member profiles, Family Dashboard, shared taxonomy | FAMILY-01–09 |
+| 14 | WanderLog | Named expense contexts for trips/events, scoped dashboards | WLOG-01–11 |
 
 ## v1.0 Highlights by Phase
 
@@ -44,3 +56,4 @@ Walnut Expense Analyser is a Windows-first, local-first desktop personal finance
 - [Roadmap](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/docs/ROADMAP.md)
 - [Delivery Model](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/docs/DELIVERY.md)
 - [Internal Planning Artifacts](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/.planning/ROADMAP.md)
+- [v2.0 Requirements](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/.planning/REQUIREMENTS.md)
