@@ -4,7 +4,7 @@ Phase 7 delivers Walnut's audit and diagnostics layer: a unified audit event led
 
 ## Status
 
-Completed on phase/7-audit-and-diagnostics and in PR review on [#49](https://github.com/bitbytes20/walnut-expense-analyser/pull/49) against release/1.0.0.
+Completed on phase/7-audit-and-diagnostics and merged into release/1.0.0 via [#49](https://github.com/bitbytes20/walnut-expense-analyser/pull/49).
 
 ## Completed Waves
 
@@ -50,20 +50,20 @@ Completed on phase/7-audit-and-diagnostics and in PR review on [#49](https://git
 
 ## Verification Artifacts
 
-- [Plan 01 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-01-SUMMARY.md)
-- [Plan 02 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-02-SUMMARY.md)
-- [Plan 03 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-03-SUMMARY.md)
-- [Plan 04 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-04-SUMMARY.md)
-- [Verification](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-VERIFICATION.md)
+- [Plan 01 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-01-SUMMARY.md)
+- [Plan 02 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-02-SUMMARY.md)
+- [Plan 03 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-03-SUMMARY.md)
+- [Plan 04 Summary](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-04-SUMMARY.md)
+- [Verification](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-VERIFICATION.md)
 
 ## Canonical Docs
 
-- [Phase 7 Context](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-CONTEXT.md)
-- [Phase 7 Research](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-RESEARCH.md)
-- [Phase 7 UI Spec](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-UI-SPEC.md)
-- [Plan 01](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-01-PLAN.md)
-- [Plan 02](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-02-PLAN.md)
-- [Plan 03](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-03-PLAN.md)
-- [Plan 04](https://github.com/bitbytes20/walnut-expense-analyser/blob/phase/7-audit-and-diagnostics/.planning/phases/07-audit-and-diagnostics/07-04-PLAN.md)
+- [Phase 7 Context](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-CONTEXT.md)
+- [Phase 7 Research](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-RESEARCH.md)
+- [Phase 7 UI Spec](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-UI-SPEC.md)
+- [Plan 01](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-01-PLAN.md)
+- [Plan 02](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-02-PLAN.md)
+- [Plan 03](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-03-PLAN.md)
+- [Plan 04](https://github.com/bitbytes20/walnut-expense-analyser/blob/release/1.0.0/.planning/phases/07-audit-and-diagnostics/07-04-PLAN.md)
 - [Roadmap](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/docs/ROADMAP.md)
 - [Delivery Model](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/docs/DELIVERY.md)

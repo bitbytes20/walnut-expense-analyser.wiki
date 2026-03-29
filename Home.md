@@ -15,22 +15,27 @@ Walnut Expense Analyser is a Windows-first, local-first desktop personal finance
 - [Phase 5 Execution](Phase-5-Execution)
 - [Phase 6 Execution](Phase-6-Execution)
 - [Phase 7 Execution](Phase-7-Execution)
-- [UI Polish Enhancements](UI-Polish-Enhancements)
+- [Phase 8 Execution](Phase-8-Execution)
 
 ## Current Status
 
-- Phases 1-6 complete and merged into release/1.0.0
-- Phase 7 complete and in PR review on [#49](https://github.com/bitbytes20/walnut-expense-analyser/pull/49)
-- Phase 7 delivers the audit event ledger, transaction-edit auditing, redacted diagnostics export, global Audit Log workspace, and Settings screen
-- Phase 8 (Settings and Release Hardening) is next
+**v1.0 (Release 1: Foundation) is complete.** All 8 phases merged into `release/1.0.0` on 2026-03-29.
 
-## Phase 7 Highlights
+- 30 execution waves shipped across 8 phases
+- Full import-to-insight loop working end-to-end
+- Audit ledger, diagnostics export, settings, backup/restore, and keyboard accessibility all included
+- Next: v2.0 Release 2: Core (Phases 9–11)
 
-- Every meaningful action (security events, transaction edits, imports, review resolutions) now writes an atomic row to `audit_events`
-- The Audit Log screen shows a filterable chronological feed by category: Security / Review / Edits / Import / Settings
-- Diagnostics bundles can be exported as redacted (safe to share) or full (local use only) from the Settings screen
-- Crash logs are silently retained at `{userData}/logs/walnut.log` and the path is disclosed in Settings
-- Review Queue detail panel now shows per-issue-type plain-English explanations and scoped action sets
+## v1.0 Highlights by Phase
+
+- **Phase 1** — app shell, PIN lock, onboarding, multi-profile, recovery key
+- **Phase 2** — ICICI XLS import, duplicate blocking, batch commit
+- **Phase 3** — review queue, import history, restore flow
+- **Phase 4** — transaction ledger, search, inline edit, rule suggestions
+- **Phase 5** — protected taxonomy, user categories, deterministic rule engine
+- **Phase 6** — snapshot aggregates, recurring detection, period comparison, dashboard drill-down
+- **Phase 7** — `audit_events` ledger, transaction-edit auditing, redacted diagnostics export, Audit Log screen
+- **Phase 8** — settings backend, encrypted backup/restore, change PIN, full reset, keyboard shortcuts, complete Settings UI
 
 ## Canonical Docs in Repo
 
