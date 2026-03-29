@@ -1,37 +1,32 @@
-﻿# Roadmap and Phases
+# Roadmap and Phases
 
-The roadmap is organized into three releases:
-
-- Foundation
-- Core
-- Smart
+The roadmap is organized into three releases: Foundation, Core, and Smart.
 
 Phase epics are tracked in GitHub Issues, with wave stories created after each phase is planned.
 
 ## Current Delivery Snapshot
 
-- Phase 1 is complete and merged into elease/1.0.0
-- Phase 1 tracking: Epic #1, Stories #14, #15, #16
-- Phase 2 is complete and in review on PR #21
-- Phase 2 tracking: Epic #2, Stories #18, #19, #20
-- Phase 3 is complete and in review on PR #26
-- Phase 3 tracking: Epic #3, Stories #22, #23, #24, #25
-- Phase 4 is complete and in review on PR #33
-- Phase 4 tracking: Epic #4, Stories #29, #30, #31, #32
-- Phase 5 is complete and in review on PR #40
-- Phase 5 tracking: Epic #5, Stories #35, #36, #37, #39
-- Phase 6 is complete and in review on PR #45
-- Phase 6 tracking: Epic #6, Stories #41, #42, #43, #44
-- Next up: Phase 7 discussion and planning
+| Phase | Name | Status | Epic | PR |
+|---|---|---|---|---|
+| 1 | Product Shell and Security | Merged | [#1](https://github.com/bitbytes20/walnut-expense-analyser/issues/1) | [#17](https://github.com/bitbytes20/walnut-expense-analyser/pull/17) |
+| 2 | Statement Import Pipeline | Merged | [#2](https://github.com/bitbytes20/walnut-expense-analyser/issues/2) | [#21](https://github.com/bitbytes20/walnut-expense-analyser/pull/21) |
+| 3 | Review Queue and Import History | Merged | [#3](https://github.com/bitbytes20/walnut-expense-analyser/issues/3) | [#26](https://github.com/bitbytes20/walnut-expense-analyser/pull/26) |
+| 4 | Transaction Ledger and Search | Merged | [#4](https://github.com/bitbytes20/walnut-expense-analyser/issues/4) | [#33](https://github.com/bitbytes20/walnut-expense-analyser/pull/33) |
+| 5 | Categories and Rules | Merged | [#5](https://github.com/bitbytes20/walnut-expense-analyser/issues/5) | [#40](https://github.com/bitbytes20/walnut-expense-analyser/pull/40) |
+| 6 | Dashboard Analytics | Merged | [#6](https://github.com/bitbytes20/walnut-expense-analyser/issues/6) | [#45](https://github.com/bitbytes20/walnut-expense-analyser/pull/45) |
+| 7 | Audit and Diagnostics | In PR review | [#7](https://github.com/bitbytes20/walnut-expense-analyser/issues/7) | [#49](https://github.com/bitbytes20/walnut-expense-analyser/pull/49) |
+| 8 | Settings and Release Hardening | Upcoming | [#8](https://github.com/bitbytes20/walnut-expense-analyser/issues/8) | — |
 
-## Foundation Focus
+## Foundation Release Phases
 
-- Phase 1: Product Shell and Security
-- Phase 2: Statement Import Pipeline
-- Phase 3: Review Queue and Import History
-- Phase 4: Transaction Ledger and Search
-- Phase 5: Categories and Rules
-- Phase 6: Dashboard Analytics
+- **Phase 1**: Product Shell and Security — onboarding, PIN lock, recovery key, multi-profile
+- **Phase 2**: Statement Import Pipeline — ICICI XLS parsing, staging, duplicate detection, batch commit
+- **Phase 3**: Review Queue and Import History — review inbox, bulk resolve, import history
+- **Phase 4**: Transaction Ledger and Search — full ledger, filtering, inline edit, rule suggestions
+- **Phase 5**: Categories and Rules — protected taxonomy, user categories, automation rules
+- **Phase 6**: Dashboard Analytics — snapshot aggregation, recurring detection, period comparison, drill-down
+- **Phase 7**: Audit and Diagnostics — event ledger, diagnostics export, Audit Log screen, Settings screen
+- **Phase 8**: Settings and Release Hardening — final polish and release preparation
 
 ## Canonical Docs
 
