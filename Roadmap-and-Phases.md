@@ -16,7 +16,7 @@ Phase epics are tracked in GitHub Issues, with wave stories created after each p
 | 6 | Dashboard Analytics | v1.0 | Merged | [#6](https://github.com/bitbytes20/walnut-expense-analyser/issues/6) | [#45](https://github.com/bitbytes20/walnut-expense-analyser/pull/45) |
 | 7 | Audit and Diagnostics | v1.0 | Merged | [#7](https://github.com/bitbytes20/walnut-expense-analyser/issues/7) | [#49](https://github.com/bitbytes20/walnut-expense-analyser/pull/49) |
 | 8 | Settings and Release Hardening | v1.0 | Merged | [#8](https://github.com/bitbytes20/walnut-expense-analyser/issues/8) | [#50](https://github.com/bitbytes20/walnut-expense-analyser/pull/50) |
-| 9 | Workflow Polish | v2.0 | In Review | [#9](https://github.com/bitbytes20/walnut-expense-analyser/issues/9) | PR pending |
+| 9 | Workflow Polish | v2.0 | In Review | [#9](https://github.com/bitbytes20/walnut-expense-analyser/issues/9) | [#56](https://github.com/bitbytes20/walnut-expense-analyser/pull/56) |
 | 10 | Rule System Expansion | v2.0 | Upcoming | [#10](https://github.com/bitbytes20/walnut-expense-analyser/issues/10) | — |
 | 11 | Budgeting Foundations | v2.0 | Upcoming | [#11](https://github.com/bitbytes20/walnut-expense-analyser/issues/11) | — |
 | 12 | AI Insights | v2.0 | Upcoming | [#12](https://github.com/bitbytes20/walnut-expense-analyser/issues/12) | — |
