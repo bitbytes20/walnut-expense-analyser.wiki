@@ -16,6 +16,8 @@ Walnut Expense Analyser is a Windows-first, local-first desktop personal finance
 - [Phase 6 Execution](Phase-6-Execution)
 - [Phase 7 Execution](Phase-7-Execution)
 - [Phase 8 Execution](Phase-8-Execution)
+- [Phase 9 Execution](Phase-9-Execution)
+- [Phase 10 Execution](Phase-10-Execution)
 
 ## Current Status
 
@@ -25,19 +27,19 @@ Walnut Expense Analyser is a Windows-first, local-first desktop personal finance
 
 - 30 execution waves shipped across 8 phases in v1.0
 - Full import-to-insight loop working end-to-end
-- Phase 9 complete — PR pending merge into release/1.1.0
-- Next: Phase 10 — Rule System Expansion
+- Phases 9 and 10 complete — PRs [#56](https://github.com/bitbytes20/walnut-expense-analyser/pull/56) and [#57](https://github.com/bitbytes20/walnut-expense-analyser/pull/57) pending merge into release/1.1.0
+- Next: Phase 11 — Budgeting Foundations
 
 ## v2.0 Scope (Phases 9–14)
 
-| Phase | Name | Key Capabilities | Requirements |
-|-------|------|-----------------|--------------|
-| 9 | Workflow Polish | Batch categorize, bulk review queue, import retry, filter presets | WORKFLOW-01–09 |
-| 10 | Rule System Expansion | AND conditions, regex, category rename/merge/archive, rule export/import | RULES-01–11 |
-| 11 | Budgeting Foundations | Monthly targets, budget vs actual, over-budget alerts, rollover | BUDGET-01–05 |
-| 12 | AI Insights | Claude API or Ollama, owner-triggered insights card | AI-01–04 |
-| 13 | Family Members | Multi-member profiles, Family Dashboard, shared taxonomy | FAMILY-01–09 |
-| 14 | WanderLog | Named expense contexts for trips/events, scoped dashboards | WLOG-01–11 |
+| Phase | Name | Key Capabilities | Requirements | Status |
+|-------|------|-----------------|--------------|--------|
+| 9 | Workflow Polish | Batch categorize, bulk review queue, import retry, filter presets | WORKFLOW-01–09 | ✓ Complete |
+| 10 | Rule System Expansion | AND conditions, regex, category rename/merge/archive, rule export/import | RULES-01–11 | ✓ Complete |
+| 11 | Budgeting Foundations | Monthly targets, budget vs actual, over-budget alerts, rollover | BUDGET-01–05 | Upcoming |
+| 12 | AI Insights | Claude API or Ollama, owner-triggered insights card | AI-01–04 | Upcoming |
+| 13 | Family Members | Multi-member profiles, Family Dashboard, shared taxonomy | FAMILY-01–09 | Upcoming |
+| 14 | WanderLog | Named expense contexts for trips/events, scoped dashboards | WLOG-01–11 | Upcoming |
 
 ## v1.0 Highlights by Phase
 
@@ -58,4 +60,3 @@ Walnut Expense Analyser is a Windows-first, local-first desktop personal finance
 - [Delivery Model](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/docs/DELIVERY.md)
 - [Internal Planning Artifacts](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/.planning/ROADMAP.md)
 - [v2.0 Requirements](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/.planning/REQUIREMENTS.md)
-- [Phase 9 Execution](Phase-9-Execution)
