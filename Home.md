@@ -21,11 +21,12 @@ Walnut Expense Analyser is a Windows-first, local-first desktop personal finance
 
 **v1.0 (Release 1: Foundation) is complete.** All 8 phases merged into `release/1.0.0` on 2026-03-29.
 
-**v2.0 (Release 2: Core) is planned.** 49 requirements across 6 phases (9–14), tracked on [milestone v2.0 Release 2: Core](https://github.com/bitbytes20/walnut-expense-analyser/milestone/2) due 2026-04-05.
+**v2.0 (Release 2: Core) is in progress.** 49 requirements across 6 phases (9–14), tracked on [milestone v2.0 Release 2: Core](https://github.com/bitbytes20/walnut-expense-analyser/milestone/2) due 2026-04-05.
 
 - 30 execution waves shipped across 8 phases in v1.0
 - Full import-to-insight loop working end-to-end
-- Next: Phase 9 — Workflow Polish
+- Phase 9 complete — PR pending merge into release/1.1.0
+- Next: Phase 10 — Rule System Expansion
 
 ## v2.0 Scope (Phases 9–14)
 
@@ -57,3 +58,4 @@ Walnut Expense Analyser is a Windows-first, local-first desktop personal finance
 - [Delivery Model](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/docs/DELIVERY.md)
 - [Internal Planning Artifacts](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/.planning/ROADMAP.md)
 - [v2.0 Requirements](https://github.com/bitbytes20/walnut-expense-analyser/blob/main/.planning/REQUIREMENTS.md)
+- [Phase 9 Execution](Phase-9-Execution)
